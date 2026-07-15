@@ -1,4 +1,4 @@
-import { safeJsonParse, safeJsonStringify } from "./jsonHelpers";
+import { safeJsonParse, safeJsonStringify } from "../utils/jsonHelpers";
 
 // ① 读取本地用户配置，解析失败给默认值，不崩溃
 interface UserSettings {

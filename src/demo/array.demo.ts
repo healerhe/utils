@@ -1,5 +1,5 @@
-import { chunk, sortBy, uniqueArray, uniqueBy } from "./array";
-import { sleep } from "./sleep";
+import { chunk, sortBy, uniqueArray, uniqueBy } from "../utils/array";
+import { sleep } from "../utils/sleep";
 
 // ① 合并多个接口的标签列表，去掉重复 ID
 const allTagIds = uniqueArray([...userTags, ...hotTags, ...defaultTags]);

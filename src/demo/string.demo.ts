@@ -1,4 +1,4 @@
-import { capitalize, formatCurrency, maskPhone, truncate } from "./string"
+import { capitalize, formatCurrency, maskPhone, truncate } from "../utils/string"
 
 // ① 状态枚举展示（后端返回小写，前端展示首字母大写）
 capitalize("pending")  // => "Pending"

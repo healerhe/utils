@@ -1,4 +1,4 @@
-import { formatDate } from "./formatDate";
+import { formatDate } from "../utils/formatDate";
 
 // ① 订单列表：显示下单时间
 formatDate("2024-04-22T14:30:00", { showTime: true })

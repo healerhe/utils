@@ -1,5 +1,5 @@
 
-import { debounce } from "./debounce";
+import { debounce } from "../utils/debounce";
 
 // ① 电商后台：商品搜索，用户停止输入 400ms 后再发请求
 //    接口调用量降低 80%，服务器压力大幅减少
